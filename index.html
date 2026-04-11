@@ -1,40 +1,94 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>web project</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header>
-    <nav class="top">
-      <img src="assets\icons\ic-burger.svg" class="top__burgermenu">
-      <img src="assets\images\logo.svg" class="top__logo">
-      <img src="assets\icons\ic-request.svg" class="top__request"> Оставить заявку
-      <img src="assets\icons\ic-status.svg" class="top__status"> Статус ремонта
-      <img src="assets\icons\ic-call.svg" class="top__call">
-      <img src="assets\icons\ic-message.svg" class="top__message">
-      <img src="assets\icons\ic-status.svg" class="top__contacts">
-    </nav>    
-  </header>
-  <main>
-    <h1 class="intrd">Услуги и сервисы</h1>
-    <nav class="services">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="top">
+        <div class="top__icon-wrap top__burger">
+          <img src="assets\icons\ic-burger.svg" />
+        </div>
+        <img src="assets\images\logo.svg" class="top__logo" />
+        <div class="top__line"></div>
+        <div class="top__line2"></div>
+        <div class="top__icon-wrap top__request">
+          <img src="assets\icons\ic-request.svg" />
+        </div>
+        <div class="top__icon-wrap top__status">
+          <img src="assets\icons\ic-status.svg" />
+        </div>
+        <div class="top__icon-wrap top__call">
+          <img src="assets\icons\ic-call.svg" />
+        </div>
+        <div class="top__icon-wrap top__message">
+          <img src="assets\icons\ic-message.svg" />
+        </div>
+        <div class="top__icon-wrap top__contacts">
+          <img src="assets/icons/ic-contacts.svg" />
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="intrdic-wrap">
+        <h1 class="intrd">Услуги и сервисы</h1>
+        <span class="icon-text request__text">Оставить заявку</span>
+        <div class="ic__request ic-wrap">
+          <img src="assets\icons\ic-request.svg" />
+        </div>
+
+        <span class="icon-text status__text">Статус ремонта</span>
+        <div class="ic__status ic-wrap">
+          <img src="assets\icons\ic-status.svg" />
+        </div>
+      </div>
+      <nav class="services">
         <ul>
-            <li class="services__recommended">Рекомендуемые бренды</li>
-            <li class="services__repair">Ремонтируемые устройства</li>
-            <li class="services__additionalservices">Дополнительные услуги</li>
-            <li class="services__prices">Цены на услуги</li>
-            <li class="services__centeradr">Адреса сервисных центров</li>
-            <li class="services__specialprices">Специальные цены</li>
-            <li class="service__reviews">Отзывы</li>
+          <li class="services__brands">Ремонтируемые бренды</li>
+          <li class="services__repair">Ремонтируемые устройства</li>
+          <li class="services__additionalservices">Дополнительные услуги</li>
+          <li class="services__prices">Цены на услуги</li>
+          <li class="services__centeradr">Адреса сервисных центров</li>
+          <li class="services__specialprices">Специальные цены</li>
+          <li class="service__reviews">Отзывы</li>
         </ul>
-    </nav>
-    <div class="info">
-      <span class="info__text">Мы являемся авторизованным сервисным центром по ремонту техники Dell. Только у нас вы можете отремонтировать свой ноутбук Dell с официальной гарантией производителя.</span>
-      <img class="info__readmore">Читать далее
-        <img class="info__photo">
-    </div>
-  </main>
-</body>
+      </nav>
+      <div class="info">
+        <div class="info__wrap">
+          <div class="info__text">
+            <p>
+              <span class="info__text1">
+                Мы являемся авторизованным сервисным центром по ремонту техники
+                Dell. Только у нас вы можете отремонтировать свой ноутбук Dell с
+                официальной гарантией производителя.</span
+              >
+            </p>
+            <p>
+              <span class="info__text2">
+                Мы успешно работаем с 1992 года и заслужили репутацию надежного
+                партнера</span
+              >
+              <span class="info__text3"
+                >, что подтверждает большое количество постоянных клиентов Мы
+                гордимся тем, что к нам обращаются по рекомендациям и, в свою
+                очередь, советуют нас родным и близким.
+              </span>
+            </p>
+          </div>
+          <div class="info__bottom">
+            <div class="info__readmore-wrap">
+              <div class="info__readmore">
+                <img src="assets\icons\ic-readmore.svg" />
+              </div>
+              <span class="info__readmoretext">Читать далее</span>
+            </div>
+          </div>
+        </div>
+        <img src="assets\images\_MG_3223.png" class="info__backgroundimg" />
+      </div>
+    </main>
+  </body>
+</html>

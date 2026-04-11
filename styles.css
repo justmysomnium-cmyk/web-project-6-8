@@ -1,62 +1,143 @@
-*{
-  box-sizing:border-box;
+@font-face {
+  font-family: "TTLakes";
+  src: url("assets/fonts/TTLakes-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
 }
 
-
-body{
-    margin: 0;
-    padding: 0;
+@font-face {
+  font-family: "TTLakes";
+  src: url("assets/fonts/TTLakes-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
 }
 
-.top__call, .top__message, .top__contacts{
-  display: none;
-}
-.services__recommended{
-  display:none !important;
+@font-face {
+  font-family: "TTLakes";
+  src: url("assets/fonts/TTLakes-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
 }
 
+@font-face {
+  font-family: "TTLakes";
+  src: url("assets/fonts/TTLakes-Thin.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+}
+
+* {
+  font-family: "TTLakes";
+
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  border-bottom: 1px solid #d9fff5;
+  padding-left: 16px;
+  padding-right: 16px;
+}
 nav {
   display: flex;
   justify-content: space-between;
-  padding: 16px;
 }
 main {
   display: flex;
   flex-direction: column;
-  background-color: #F8F8F8;
+  gap: 24px;
+  background-color: #f8f8f8;
+  padding-left: 16px;
+  padding-right: 16px;
 }
+
+p {
+  margin: 0;
+  padding: 0;
+}
+
 .info__text {
-  font-size: 14px;
+  display: inline-flex;
+  width: 288px;
+  margin-bottom: 16px;
 }
-.intrd{
+
+.info__text2,
+.info__text3,
+.ic-wrap {
+  display: none;
+}
+.info__text1 {
+  font-size: 14px;
+
+  color: #1b1c21;
+}
+.intrd {
+  display: flex;
+  align-items: center;
+  width: 304px;
+  height: 40px;
   font-size: 28px;
   font-weight: 700;
+  margin: 24px 0 0 -16px;
+  padding-left: 16px;
+  border-left: 4px solid #41f6d7;
+  letter-spacing: 0.6px;
+  color: #1b1c21;
 }
 
 .services {
   width: 100%;
-  overflow: hidden; 
+  overflow: hidden;
 }
 
-.top{
-    display: flex;
-    align-items: center;
-    flex-shrink: 0;
-    background-color: #FF3E79;
-    height: 40px;
-    width: 40px;
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 88px;
 }
 
-.top__logo {
-    background-color: white;
+.top__icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #ff3e79;
+  border-radius: 50%;
+}
+
+.top__line {
+  width: 2px;
+  height: 32px;
+  background-color: #eaeaea;
+}
+.top__line2 {
+  width: 2px;
+  height: 32px;
+  background-color: #eaeaea;
+  display: none;
+}
+
+.top__call,
+.top__message,
+.top__contacts,
+.icon-text {
+  display: none;
 }
 
 .services ul {
   display: flex;
-  flex-direction: row; 
+  flex-direction: row;
   flex-wrap: nowrap;
   overflow-x: auto;
   width: max-content;
+  scrollbar-width: none;
   list-style: none;
   padding: 0;
   margin: 0;
@@ -67,11 +148,202 @@ main {
   flex-shrink: 0;
   display: flex;
   justify-content: center;
-  align-items:center;
+  align-items: center;
   width: max-content;
   font-size: 16px;
-  height:40px;
-  padding: 8px;
+  height: 40px;
+  padding: 16px;
   margin: 0;
-  background-color: wheat;
+  letter-spacing: -0.2px;
+}
+
+.services ul li:hover {
+  background-color: #ffffff;
+  border: 2px solid #b8ffec;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.info__backgroundimg {
+  width: 100vw;
+  padding: 0;
+}
+
+.info__readmore-wrap {
+  display: flex;
+  width: 132px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  margin-bottom: 16px;
+}
+.info__readmore {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+}
+.info__readmoretext {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.2px;
+  color: #1b1c21;
+}
+
+main .info__backgroundimg {
+  margin-left: -16px;
+}
+
+@media (min-width: 768px) {
+  main {
+    padding-left: 24px;
+    padding-right: 24px;
+    gap: 32px;
+  }
+  header{
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .intrd {
+    margin: 32px 0 0 -24px;
+  }
+  .top__call {
+    margin-left: auto;
+  }
+
+  .info__text2,
+  .top__call,
+  .top__message,
+  .top__contacts {
+    display: flex;
+  }
+  .top__status,
+  .top__request {
+    order: 1;
+  }
+  nav {
+    gap: 16px;
+  }
+  .top__line {
+    order: 1;
+  }
+  .top__burger {
+    order: -2;
+  }
+  .top__line2 {
+    order: -1;
+    display: block;
+  }
+
+  .info {
+    flex-direction: row;
+    gap: 48px;
+    margin-bottom: 32px;
+  }
+  .info__text {
+    flex-direction: column;
+    justify-content: space-around;
+    width: 312px;
+    height: 160px;
+    margin-bottom: 10px;
+    gap: 16px;
+    line-height: 20px;
+  }
+  .info__text2 {
+    font-size: 14px;
+    color: #1b1c21;
+  }
+  main .info__backgroundimg {
+    width: 50%;
+    margin-left: 0px;
+  }
+
+  p1 {
+    width: 100%;
+    height: 100%;
+  }
+  .info__wrap {
+    display: flex;
+    flex-direction: column;
+  }
+  .info__readmore-wrap {
+    margin-bottom: 0px;
+  }
+}
+
+@media (min-width: 1120px) {
+  .info__text2, .info__text3 {
+    display: inline;
+    font-size: 14px;
+    color: #1b1c21;
+  }
+  .icon-text {
+    display: inline;
+    font-size: 14px;
+    color: #1b1c21;
+  }
+  main {
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-top: 42px;
+    gap: 8px;
+  }
+  
+  .services ul {
+    flex-wrap: wrap;
+    gap: 16px;
+    
+  }
+  .request__text{
+    margin-left: auto;
+  }
+
+  header {
+    display: none;
+  }
+  .ic-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #ff3e79;
+    border-radius: 50%;
+  }
+  .intrd {
+    margin: 0;
+  }
+  .intrdic-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40px;
+    gap: 8px;
+  }
+  .ic__request{
+    margin-right: 24px;
+  }
+  .intrd{
+    margin-left: -32px;
+    padding-left: 32px;
+  }
+  .info{
+    justify-content: space-between;
+  }
+  .info__wrap{
+    width: 490px;
+    gap: 14px;
+  }
+  .info__text{
+    width: 490px;
+    height: 160px;
+    gap: 32px;
+    
+  }
 }
